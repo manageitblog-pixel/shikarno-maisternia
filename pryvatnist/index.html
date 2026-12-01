@@ -1,0 +1,143 @@
+<!doctype html>
+<!-- Майстерня ШІкарно — конфіденційність (→ /pryvatnist/). Лише факти з коду: static/root/blocks/index.html (localStorage, модуль статистики), sw.js, сторінки drafts/maisternia/, воркер stats/worker.js. Шапку, підвал, Байта (мітка @bait) і посилання CONTACT/TG_PDF вставляє tools/maisternia/build.py. -->
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Конфіденційність — Майстерня ШІкарно і гра «Код Байта»</title>
+<meta name="description" content="Що зберігають продукти Майстерні ШІкарно: без акаунтів і реклами; прогрес «Коду Байта» лише на пристрої; анонімні лічильники без імені й ID, які можна вимкнути.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://maisternia.shikarno.com.ua/pryvatnist/">
+<meta property="og:site_name" content="Майстерня ШІкарно">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Конфіденційність — Майстерня ШІкарно і «Код Байта»">
+<meta property="og:description" content="Без акаунтів і реклами. Прогрес гри — лише на пристрої. Анонімні лічильники без імені й ID — і як їх вимкнути.">
+<meta property="og:url" content="https://maisternia.shikarno.com.ua/pryvatnist/">
+<meta property="og:image" content="https://maisternia.shikarno.com.ua/assets/og/pryvatnist.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Конфіденційність — Майстерня ШІкарно і «Код Байта»">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7F4FF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A1C" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Конфіденційність", "url": "https://maisternia.shikarno.com.ua/pryvatnist/", "inLanguage": "uk", "isPartOf": {"@type": "WebSite", "name": "Майстерня ШІкарно", "url": "https://maisternia.shikarno.com.ua/"}, "dateModified": "2026-11-29"},
+ {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Майстерня ШІкарно", "item": "https://maisternia.shikarno.com.ua/"},
+ {"@type": "ListItem", "position": 2, "name": "Конфіденційність", "item": "https://maisternia.shikarno.com.ua/pryvatnist/"}]}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header class="top">
+ <div class="wrap top-in">
+  <a class="brand" href="../" aria-label="Майстерня ШІкарно — на головну"><span class="brand-m">Майстерня</span><span class="logo"><span class="logo-shi">ШІ</span><span class="logo-rest">карно</span></span></a>
+  <nav class="nav" aria-label="Меню">
+   <a href="../produkty/">Продукти</a>
+   <a href="../pidkhid/">Підхід</a>
+   <a href="../pro-nas/">Про нас</a>
+   <a href="https://shikarno.com.ua/">Медіа ШІкарно ›</a>
+  </nav>
+ </div>
+</header>
+
+
+<main id="main" class="wrap">
+<p class="crumbs"><a href="../">Майстерня ШІкарно</a> › Конфіденційність</p>
+<section class="prose">
+  <p class="kicker">Конфіденційність</p>
+  <h1>Що ми знаємо про вас: майже нічого</h1>
+  <p class="lede">Тут чесно й за фактами описано, які дані обробляють сайт Майстерні та її продукти. Оновлено 29 листопада 2026 року.</p>
+  <ul class="facts">
+    <li>У Майстерні немає акаунтів, реєстрації й реклами. Ми не встановлюємо cookies і нічого не продаємо.</li>
+    <li>Те, що ви вводите в гру «Код Байта» (ім’я, прогрес), зберігається лише на вашому пристрої.</li>
+    <li>Ми рахуємо <a href="#statystyka">анонімну статистику</a>: лише загальні лічильники за день, без імені, без ID пристрою й без IP-адрес. У грі її можна вимкнути.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="sait" class="prose">
+  <h2 id="sait">Сайт Майстерні</h2>
+  <p>Сайт — це статичні сторінки без форм, cookies і рекламних скриптів. Але дещо браузер усе ж завантажує зі сторонніх серверів або надсилає, і про це варто знати:</p>
+  <dl class="dl">
+    <div><dt>Шрифти Google Fonts</dt><dd>Шрифти Montserrat і Golos Text завантажуються з серверів Google (fonts.googleapis.com, fonts.gstatic.com). Як і для будь-якого запиту в інтернеті, Google при цьому бачить IP-адресу й відомості про браузер. Як Google поводиться з цими даними — у <a href="https://policies.google.com/privacy?hl=uk" rel="noopener">політиці конфіденційності Google</a>.</dd></div>
+    <div><dt>Хостинг</dt><dd>Сайт розміщено на GitHub Pages. GitHub технічно обробляє IP-адреси відвідувачів, щоб доставляти сторінки й захищати сервіс; журналів відвідувань ми не отримуємо.</dd></div>
+    <div><dt>Лічильник сторінок «Коду Байта»</dt><dd>На сторінках гри (про гру, батькам, вчителям) крихітний скрипт повідомляє наш лічильник, що сторінку відкрили, і що натиснули «Встановити гру». Надсилається лише назва сторінки й подія, без cookies і будь-яких ID. Подробиці — <a href="#statystyka">нижче</a>.</dd></div>
+    <div><dt>Посилання назовні</dt><dd>Кнопки «Написати нам» і PDF ведуть у Telegram, сторінки ШІ-помічників — на shikarno.com.ua. Там діють правила відповідних сервісів, а не цієї сторінки.</dd></div>
+  </dl>
+</section>
+
+<section aria-labelledby="kod-bajta" class="prose">
+  <h2 id="kod-bajta">Гра «Код Байта»</h2>
+  <p>Гра — вебзастосунок, який встановлюється на пристрій із браузера. Сервера з даними гравців у неї немає: усе, що гра пам’ятає про дитину, вона пам’ятає у сховищі браузера (<code>localStorage</code>) на самому пристрої. Окремо гра надсилає анонімні лічильники — що саме, описано <a href="#statystyka">нижче</a>.</p>
+  <dl class="dl">
+    <div><dt>Ім’я й робот</dt><dd>Ключ <code>kod-bajta-player-v1</code>: ім’я, яке дитина ввела на початку (можна будь-яке, хоч «Гравець»), і номер обраного робота.</dd></div>
+    <div><dt>Прогрес і налаштування</dt><dd>Ключ <code>bait-draws-v1</code>: зірки й пройдені рівні, досягнення, переглянуті уроки, речі з гардероба Байта, лампочки-підказки, серія днів і дата останньої гри для неї, тема, мова, звук і швидкість. Імені тут немає.</dd></div>
+    <div><dt>Службове для статистики</dt><dd>Ключ <code>kod-bajta-stats-v1</code>: дата першого запуску з іконки, дата останнього надісланого «відкриття» і чи вимкнено статистику. Ключ <code>kod-bajta-stats-q-v1</code>: до 50 лічильників, що чекають інтернету. Дата першого запуску з пристрою не надсилається — лише кількість днів від неї групою (див. нижче).</dd></div>
+    <div><dt>Офлайн-кеш</dt><dd>Сервіс-воркер (<code>sw.js</code>) зберігає файли гри й шрифти в кеші браузера, щоб гра працювала без інтернету. Це копії файлів, а не дані про дитину.</dd></div>
+    <div><dt>Що гра завантажує з мережі</dt><dd>Свої файли з нашого сайту, номер версії (<code>version.txt</code>) — щоб оновлюватися самостійно, — і шрифти Google Fonts. Ці запити не містять імені чи прогресу дитини. Ім’я, робот і збережений прогрес гра нікуди не надсилає; надсилає лише анонімні лічильники, описані нижче.</dd></div>
+    <div><dt>Чого в грі немає</dt><dd>Акаунтів, реклами, сторонньої аналітики (Google Analytics тощо), покупок за гроші, чату, посилань у соцмережі, доступу до камери, мікрофона чи геолокації.</dd></div>
+  </dl>
+  <h3 style="margin-top:1.5rem">Як стерти дані гри</h3>
+  <ul>
+    <li>Прогрес: у налаштуваннях гри — «Почати все спочатку» (натиснути двічі). Ім’я лишається, його можна змінити в профілі.</li>
+    <li>Усе разом: видалити застосунок із головного екрана. На iPhone разом з іконкою зникає й усе збережене.</li>
+    <li>На комп’ютері: видалити застосунок або очистити дані сайту в налаштуваннях браузера.</li>
+  </ul>
+  <p class="note">Якщо колись з’явиться перенесення прогресу між пристроями, воно працюватиме через код відновлення без імені, пошти й телефону, а цю сторінку ми оновимо заздалегідь.</p>
+</section>
+
+<section aria-labelledby="statystyka" class="prose">
+  <h2 id="statystyka">Анонімна статистика «Коду Байта»</h2>
+  <p>Щоб розуміти, чи діти повертаються до гри і на яких рівнях їм важко, ми рахуємо кілька загальних лічильників. Це лічильники за день, а не записи про людей: сервер знає «сьогодні 12 разів пройшли рівень «Квадрат»», але не знає, хто саме.</p>
+  <dl class="dl">
+    <div><dt>Що рахуємо</dt><dd>
+      <b>Встановлення</b> — перший запуск гри з іконки на головному екрані.<br>
+      <b>Відкриття</b> — не частіше одного разу на день з пристрою, разом із групою «скільки днів минуло від встановлення» (0, 1, 2–3, 4–7, 8–14, 15–30, понад 30).<br>
+      <b>Пройдений рівень</b> — світ, номер рівня, скільки зірок (1–3) і скільки лампочок-підказок витрачено (0–5).<br>
+      <b>Невдалий запуск програми</b> — світ і рівень, не більше одного разу на рівень за сеанс гри.<br>
+      <b>Сторінки сайту</b> — що відкрили сторінку «Коду Байта» і що натиснули «Встановити гру».</dd></div>
+    <div><dt>Чого не збираємо</dt><dd>Імені, обраного робота, віку, прогресу загалом, ідентифікатора пристрою чи профілю, cookies, «відбитка» браузера. Наш сервер не записує IP-адреси й відомості про браузер (User-Agent) ні в базу, ні в журнали. Об’єднати лічильники в історію однієї дитини неможливо: у них немає нічого, що її позначає.</dd></div>
+    <div><dt>Коли надсилається</dt><dd>Лише зі встановленої гри (не з вкладки браузера) і лише коли перемикач у налаштуваннях увімкнено. Без інтернету лічильники чекають у черзі на пристрої (до 50) і надсилаються пізніше.</dd></div>
+    <div><dt>Де зберігається</dt><dd>У нашій базі на Cloudflare (сервіс Workers і Durable Objects; <code>shikarno-stats.manageit-blog.workers.dev</code>). Лічильники зберігаються до 400 днів, потім видаляються. Cloudflare, як і будь-який хостинг, технічно бачить IP-адресу, щоб доставити запит, — за своїми <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">правилами</a>; ми цих адрес не отримуємо й не зберігаємо. Доступ до підсумків є лише в команди ШІкарно за секретним ключем.</dd></div>
+    <div><dt>Як вимкнути</dt><dd>У грі: «Налаштування» → «Надсилати анонімну статистику» → «Вимкнено». Після цього гра нічого не надсилає, а черга на пристрої стирається. На сторінках сайту лічильник можна заблокувати будь-яким блокувальником або вимкнувши JavaScript — сторінки працюють і без нього.</dd></div>
+  </dl>
+</section>
+
+<section aria-labelledby="pomichnyky" class="prose">
+  <h2 id="pomichnyky">ШІ-помічники й PDF</h2>
+  <p>Сторінки помічників розміщені на <a href="https://shikarno.com.ua/">shikarno.com.ua</a>, там діє <a href="https://shikarno.com.ua/pryvatnist/">політика конфіденційності медіа ШІкарно</a>. Інструкцію помічника ви вставляєте у власний ChatGPT, Gemini чи Claude — ваших чатів ми не бачимо, а дані в них обробляє відповідний сервіс за своїми правилами. PDF «50 промптів українською» лежить у нашому Telegram-каналі.</p>
+</section>
+
+<section aria-labelledby="kontakt" class="prose">
+  <h2 id="kontakt">Якщо ви нам пишете</h2>
+  <p>Зв’язок — через наш Telegram-бот. Ми бачимо те, що ви надіслали, і ваш профіль Telegram у тому вигляді, як його показує Telegram. Відповідаємо там само.</p>
+  <p class="btns"><a class="btn" href="https://t.me/ShikarnoPartnersBot?start=site" rel="noopener">Написати нам</a></p>
+</section>
+</main>
+
+<footer class="foot">
+ <div class="wrap foot-in">
+  <div class="foot-brand">
+   <a class="brand" href="../"><span class="brand-m">Майстерня</span><span class="logo"><span class="logo-shi">ШІ</span><span class="logo-rest">карно</span></span></a>
+   <p>Тут ШІкарно робить корисні штуки зі штучним інтелектом і про нього. Байт — оригінальний персонаж ШІкарно.</p>
+  </div>
+  <nav aria-label="Майстерня">
+   <h2>Майстерня</h2>
+   <ul><li><a href="../">Головна</a></li><li><a href="../produkty/">Продукти</a></li><li><a href="../pidkhid/">Наш підхід</a></li><li><a href="../pro-nas/">Про нас</a></li><li><a href="../pryvatnist/">Конфіденційність</a></li></ul>
+  </nav>
+  <nav aria-label="Продукти">
+   <h2>Продукти</h2>
+   <ul><li><a href="../produkty/dlya-roboty/">ШІ-помічники для роботи</a></li><li><a href="../kod-bajta/">Код Байта</a></li><li><a href="../kod-bajta/batkam/">Код Байта: батькам</a></li><li><a href="../kod-bajta/vchytelyam/">Код Байта: вчителям</a></li></ul>
+  </nav>
+  <nav aria-label="ШІкарно">
+   <h2>ШІкарно</h2>
+   <ul><li><a href="https://shikarno.com.ua/">shikarno.com.ua — медіа про ШІ</a></li><li><a href="https://t.me/ShikarnoPartnersBot?start=site" rel="noopener">Написати нам</a></li></ul>
+  </nav>
+ </div>
+</footer>
+
+</body>
+</html>
